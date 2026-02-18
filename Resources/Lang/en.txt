@@ -1,0 +1,55 @@
+noAdfound=cant load ad please try again or check your connection \n thank you for understanding
+adPanelTxt=watch a small video to skip or solve this level
+lvlCleared=LEVEL COMPLETED
+gridLocked=unlock at least 10 levels in the previous grid to unlock this one
+purchaseComplete=thank you for purchasing our product hope you enjoy our game
+purchase=remove ads and unlock all levels
+deleteAll=remove all your progress
+allLevelsPlayed=ALL LEVELS CLEARED \n this game is still under developement if you like it and want more levels please show your support by rating this game
+
+
+
+
+story00=Milo sat on cold stone in lost land. A murmur by air and rustle by trees did stir. Milo did not stay calm; mind in a stir. A curious ray by sun did cast a lone tone on a coral bed. A clue: a turn in mold on a cold stone. A tale was born: a race to soar, a call to act. Milo did run, not to stray, but to act and turn a day to art.
+story000=Tim and Polly stand on a small hill. a pale light shines on the land. in Tims hand is an old map. "This map is odd", Polly says. "It has no path, only a star", Tim nods. "Lets go to the star" He points ahead. The land is dim, and the air is still. yet they step on
+story001=They step on soft sand. A tall pine stands alone. Tim stops. "Look!" He points at a shape in the sand. A small sign is there, old and thin. Polly picks it up. "A path is near." Tim and Polly look ahead. A light glows past the trees. They must find out what waits.
+story002=The path is long, but they do not stop. At last, they see it; a tall stone with a gold star. "This is the place!" Polly says. She taps the stone, and it shakes. A small door opens. Tim and Polly step in. A glow fills the space. They smile. They have found the lost place.
+//story00=Tim and Polly stand near an old gate. A pale light shines on the land. In Tim's palm is an old map. "This map is odd," Polly says. "It has no path, only a sign," Tim nods. "Lets go to the sign," he points ahead. The land is dim, and the air is still. Yet they step on.
+story01=At the gate, they step into a dim, silent site. A tall, stern man stands at a door. The man says, "I hold the tale. The map is not odd; it is a sign." Tim and Polly listen. The man hints: "Let the tale start."
+story02=Tim and Polly step on a dim, long road. They sort the tale and note a sign to halt at the gate. They tread on; their step is set and aim is in sight.At the gate, Tim and Polly stand. A pale light is on the land. The tale is told; their step is set, their goal in sight. They tread on, hearts alight.
+story03=At the gate, Tim and Polly stand. A pale light is on the land. The tale is told; their step is set, their goal in sight. They tread on, hearts alight.
+story10=Lia and Tom walk to the lake. The wind is soft, and the sky is dim. But when they get there, they stop. "The bridge is gone!" Tom says. The old wood is in the water. Lia looks across the lake. "We need to go to the other side." But how?
+story11=They look for a way. Then, Lia sees it—a small boat by the rocks. Tom runs to it. "It looks old, but it may work." They push the boat into the lake and step in. The water is still. They row, but a noise makes them stop.
+story20=Sam ran to the old mill. A map sat inside, past a torn mat. "This is it," Sam said. "I must go." A storm was near, and time was thin.
+story21=The map had a trail. Sam ran past a small port.A tall post sat in mist. "Is this the spot?" Sam asked.No sign, no sound. Sam sat to think.
+story22=Sam taps a part of the post. A small print is on it."This is the sign!" Sam said. The map was right.Sam ran on. The path was not lost.
+story30=Dan and Sara sat at a cart. A card set on it had a neat note: "Act in care, scan a scent." Dan did read it. Sara did scan the card. Dan did act in art. A tone in care did mend a core. Dan, Sara tend art. A card, a note, a scent set a heart. Time did end a trance.
+
+story31=Red fox sits in the forest. He is at rest. His nest is in a safe den. A stern rat is set to snare the nest. The rat is not at ease. Red fox is set to end the stern rat. He sets a snare; the rat is in it. The deed is done.
+
+story32=A red fox jumps up a hill. It stops at a lilac patch, sniffing the air. Something is odd. The mist is thick, hiding the path. It hops closer and spots a hat. The hat is torn and damp. Who left it here? The fox listens—only silence. The mist swirls, and a shadow shifts. The fox tenses. Is someone there? It waits, but the shadow is gone. The hill is still, but the mystery remains.
+
+story40=Tim and Polly stand near an old gate. A pale light shines on the land. In Tim's palm is an old map. "This map is odd," Polly says. "It has no path, only a sign," Tim nods. "Lets go to the sign," he points ahead. The land is dim, and the air is still. Yet they step on.
+//story01=At the gate, they step into a dim, silent site. A tall, stern man stands at a door. The man says, "I hold the tale. The map is not odd; it is a sign." Tim and Polly listen. The man hints: "Let the tale start."
+//story02=Tim and Polly step on a dim, long road. They sort the tale and note a sign to halt at the gate. They tread on; their step is set and aim is in sight.At the gate, Tim and Polly stand. A pale light is on the land. The tale is told; their step is set, their goal in sight. They tread on, hearts alight.
+//story03=At the gate, Tim and Polly stand. A pale light is on the land. The tale is told; their step is set, their goal in sight. They tread on, hearts alight.
+
+
+chapter00=The Lost Map
+chapter01=The Hidden Sign
+chapter02=The Secret Place
+chapter10=The Broken Bridge
+chapter11=The Strange Boat
+chapter20=The Missing Map
+chapter21=The Silent Path
+chapter22=The Hidden Mark
+chapter30=
+chapter31=
+chapter32=
+chapter40=
+chapter41=
+chapter42=
+
+
+
+
